@@ -1,3 +1,0 @@
-File contents:
-Welcome to Computer Networks.
-This is a UDP file transfer program.
